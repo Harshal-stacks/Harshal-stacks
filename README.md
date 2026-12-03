@@ -74,12 +74,13 @@ me = Harshal()
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Harshal-stacks&show_icons=true&hide_border=false&bg_color=0D0D0D&title_color=E11D48&icon_color=FF4D6D&text_color=F5E6E8&border_color=5C0A14&ring_color=E11D48&rank_icon=github&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshal-stacks&layout=compact&hide_border=false&bg_color=0D0D0D&title_color=E11D48&text_color=F5E6E8&border_color=5C0A14" alt="langs" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=Harshal-stacks&background=0D0D0D&stroke=5C0A14&ring=E11D48&fire=FF4D6D&currStreakNum=F5E6E8&sideNums=F5E6E8&currStreakLabel=FF4D6D&sideLabels=FF4D6D&dates=9B8A8D&border=5C0A14&hide_border=false" alt="streak" />
+
+<br/><br/>
+
+![Followers](https://img.shields.io/github/followers/Harshal-stacks?style=for-the-badge&logo=github&logoColor=FF4D6D&label=FOLLOWERS&color=9B111E&labelColor=0D0D0D)
+![Public Repos](https://img.shields.io/badge/PUBLIC%20REPOS-3-E11D48?style=for-the-badge&logo=git&logoColor=white&labelColor=0D0D0D)
+![Member Since](https://img.shields.io/badge/BUILDING%20IN%20PUBLIC-2026-5C0A14?style=for-the-badge&logo=github&logoColor=FF4D6D&labelColor=0D0D0D)
 
 </div>
 
@@ -88,32 +89,35 @@ me = Harshal()
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshal-stacks&bg_color=0D0D0D&color=F5E6E8&line=E11D48&point=FF4D6D&area_color=9B111E&area=true&hide_border=true&custom_title=Contribution%20Pulse" width="100%" alt="activity graph" />
+<img src="https://ghchart.rshah.org/E11D48/Harshal-stacks" width="100%" alt="contribution graph" />
 
 </div>
 
 <!-- ═══════════════ PROJECTS ═══════════════ -->
 ## `> cat ./projects`
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Harshal-stacks/-AI-Interview-Prep-Assistant">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Harshal-stacks&repo=-AI-Interview-Prep-Assistant&bg_color=0D0D0D&title_color=E11D48&icon_color=FF4D6D&text_color=F5E6E8&border_color=5C0A14" alt="Interview Prep" />
-</a>
-<a href="https://github.com/Harshal-stacks/Recipe-finder-project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Harshal-stacks&repo=Recipe-finder-project&bg_color=0D0D0D&title_color=E11D48&icon_color=FF4D6D&text_color=F5E6E8&border_color=5C0A14" alt="Recipe Finder" />
-</a>
+### 🩸 [AI Interview Prep Assistant](https://github.com/Harshal-stacks/-AI-Interview-Prep-Assistant)
+`INTERVIEW OS` — AI-powered interview preparation assistant.
 
-</div>
+![Language](https://img.shields.io/github/languages/top/Harshal-stacks/-AI-Interview-Prep-Assistant?style=flat-square&color=9B111E&labelColor=0D0D0D&logo=css3&logoColor=FF4D6D)
+![Last Commit](https://img.shields.io/github/last-commit/Harshal-stacks/-AI-Interview-Prep-Assistant?style=flat-square&color=5C0A14&labelColor=0D0D0D)
 
-<!-- ═══════════════ TROPHIES ═══════════════ -->
-## `> trophies --unlocked`
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+### 🍳 [Recipe Finder](https://github.com/Harshal-stacks/Recipe-finder-project)
+Responsive recipe web app: random recipes, dish search, ingredients and instructions via TheMealDB API.
 
-<img src="https://github-profile-trophy.vercel.app/?username=Harshal-stacks&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="trophies" />
+![Language](https://img.shields.io/github/languages/top/Harshal-stacks/Recipe-finder-project?style=flat-square&color=9B111E&labelColor=0D0D0D&logo=javascript&logoColor=FF4D6D)
+![Last Commit](https://img.shields.io/github/last-commit/Harshal-stacks/Recipe-finder-project?style=flat-square&color=5C0A14&labelColor=0D0D0D)
 
-</div>
+</td>
+</tr>
+</table>
 
 <!-- ═══════════════ CONNECT ═══════════════ -->
 ## `> ping harshal`
